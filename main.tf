@@ -62,6 +62,7 @@ resource "aws_iam_role" "iam_role" {
   assume_role_policy    = data.aws_iam_policy_document.iam_trusted.json
   max_session_duration  = var.max_session_duration
   force_detach_policies = true
+  tags                  = var.tags
 }
 
 # Maps the given list of existing policies to the role
